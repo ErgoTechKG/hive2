@@ -1,0 +1,106 @@
+# Page snapshot
+
+```yaml
+- complementary:
+  - heading "课程管理系统" [level=2]
+  - menu:
+    - menuitem "dashboard 工作台":
+      - img "dashboard"
+      - text: 工作台
+    - menuitem "book 课程管理":
+      - img "book"
+      - text: 课程管理
+    - menuitem "team 学生管理":
+      - img "team"
+      - text: 学生管理
+    - menuitem "file-text 任务管理":
+      - img "file-text"
+      - text: 任务管理
+    - menuitem "folder 资源管理":
+      - img "folder"
+      - text: 资源管理
+    - menuitem "bell 通知中心 5":
+      - img "bell"
+      - text: 通知中心
+      - superscript: "5"
+    - menuitem "calendar 日程管理":
+      - img "calendar"
+      - text: 日程管理
+    - menuitem "folder 文档中心":
+      - img "folder"
+      - text: 文档中心
+    - menuitem "question-circle 帮助中心":
+      - img "question-circle"
+      - text: 帮助中心
+- banner:
+  - button "menu-fold":
+    - img "menu-fold"
+  - button "bell":
+    - img "bell"
+  - superscript: "5"
+  - text: 张 张教授 (教授)
+- main:
+  - heading "教授工作台" [level=2]
+  - text: 管理课程
+  - img "book"
+  - text: 3 门 指导学生
+  - img "team"
+  - text: 24 人 待批作业
+  - img "file-text"
+  - text: 8 份 本周会议
+  - img "calendar"
+  - text: 5 场 待办任务
+  - button "查看全部"
+  - list:
+    - listitem:
+      - heading "批改机器学习课程作业" [level=4]
+      - text: 实验室轮转-AI实验室 截止：2025-08-10
+      - list:
+        - listitem:
+          - img "clock-circle"
+          - text: 待处理
+    - listitem:
+      - heading "准备下周组会内容" [level=4]
+      - text: 实验室轮转-机器人实验室 截止：2025-08-08
+      - list:
+        - listitem:
+          - img "clock-circle"
+          - text: 待处理
+    - listitem:
+      - heading "审核学生提交的项目报告" [level=4]
+      - text: 综合素质评价 截止：2025-08-15
+      - list:
+        - listitem:
+          - img "check-circle"
+          - text: 已完成
+  - text: 近期会议
+  - button "查看日程"
+  - list:
+    - listitem:
+      - img "calendar"
+      - heading "AI实验室周会" [level=4]
+      - text: 2025-08-05 14:00 实验楼A301
+    - listitem:
+      - img "calendar"
+      - heading "学生答辩会" [level=4]
+      - text: 2025-08-07 09:00 教学楼B203
+    - listitem:
+      - img "calendar"
+      - heading "课题组讨论会" [level=4]
+      - text: 2025-08-09 15:30 线上会议
+  - text: 学生学习进度
+  - button "管理学生"
+  - list:
+    - listitem:
+      - strong: 张三
+      - text: AI实验室 进步
+      - progressbar: 85%
+    - listitem:
+      - strong: 李四
+      - text: 机器人实验室 稳定
+      - progressbar: 72%
+    - listitem:
+      - strong: 王五
+      - text: AI实验室 需关注
+      - progressbar: 65%
+```

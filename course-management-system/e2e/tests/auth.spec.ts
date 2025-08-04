@@ -25,8 +25,11 @@ test.describe('Authentication', () => {
   test('should login successfully as professor', async ({ page }) => {
     await login(page, 'professor');
     
-    // Check dashboard elements
-    await expect(page.locator('h2')).toContainText('教授工作台');
+    // Wait for dashboard to load completely
+    await page.waitForLoadState('networkidle');
+    
+    // Check dashboard elements with more specific selectors
+    await expect(page.locator('h2').filter({ hasText: '教授工作台' })).toBeVisible();
     await expect(page.locator('.ant-layout-sider')).toContainText('课程管理系统');
     await expect(page.locator('.ant-avatar')).toContainText('张');
     await expect(page.locator('.ant-space')).toContainText('教授');
@@ -35,7 +38,10 @@ test.describe('Authentication', () => {
   test('should login successfully as student', async ({ page }) => {
     await login(page, 'student');
     
-    await expect(page.locator('h2')).toContainText('学生工作台');
+    // Wait for dashboard to load completely
+    await page.waitForLoadState('networkidle');
+    
+    await expect(page.locator('h2').filter({ hasText: '学生工作台' })).toBeVisible();
     await expect(page.locator('.ant-avatar')).toContainText('李');
     await expect(page.locator('.ant-space')).toContainText('学生');
   });
@@ -43,7 +49,10 @@ test.describe('Authentication', () => {
   test('should login successfully as secretary', async ({ page }) => {
     await login(page, 'secretary');
     
-    await expect(page.locator('h2')).toContainText('秘书工作台');
+    // Wait for dashboard to load completely
+    await page.waitForLoadState('networkidle');
+    
+    await expect(page.locator('h2').filter({ hasText: '秘书工作台' })).toBeVisible();
     await expect(page.locator('.ant-avatar')).toContainText('王');
     await expect(page.locator('.ant-space')).toContainText('科研秘书');
   });
@@ -51,7 +60,10 @@ test.describe('Authentication', () => {
   test('should login successfully as leader', async ({ page }) => {
     await login(page, 'leader');
     
-    await expect(page.locator('h2')).toContainText('领导仪表板');
+    // Wait for dashboard to load completely
+    await page.waitForLoadState('networkidle');
+    
+    await expect(page.locator('h2').filter({ hasText: '领导仪表板' })).toBeVisible();
     await expect(page.locator('.ant-avatar')).toContainText('刘');
     await expect(page.locator('.ant-space')).toContainText('领导');
   });
@@ -72,11 +84,17 @@ test.describe('Authentication', () => {
 
   test('should use quick login buttons', async ({ page }) => {
     await page.goto('/login');
+    await page.waitForLoadState('networkidle');
     
     // Click professor quick login
     await page.click('button:has-text("教授登录")');
     await page.click('button[type="submit"]');
     
-    await expect(page).toHaveURL('/professor/dashboard');
+    // Wait for navigation and dashboard load
+    await page.waitForURL('**/professor/dashboard', { timeout: 10000 });
+    await page.waitForLoadState('networkidle');
+    
+    await expect(page).toHaveURL(/\/professor\/dashboard$/);
+    await expect(page.locator('h2').filter({ hasText: '教授工作台' })).toBeVisible();
   });
 });

@@ -1,0 +1,106 @@
+# Page snapshot
+
+```yaml
+- complementary:
+  - heading "课程管理系统" [level=2]
+  - menu:
+    - menuitem "dashboard 工作台":
+      - img "dashboard"
+      - text: 工作台
+    - menuitem "book 课程中心":
+      - img "book"
+      - text: 课程中心
+    - menuitem "file-text 作业管理":
+      - img "file-text"
+      - text: 作业管理
+    - menuitem "calendar 考勤管理":
+      - img "calendar"
+      - text: 考勤管理
+    - menuitem "user 个人中心":
+      - img "user"
+      - text: 个人中心
+    - menuitem "bell 通知中心 5":
+      - img "bell"
+      - text: 通知中心
+      - superscript: "5"
+    - menuitem "calendar 日程管理":
+      - img "calendar"
+      - text: 日程管理
+    - menuitem "folder 文档中心":
+      - img "folder"
+      - text: 文档中心
+    - menuitem "question-circle 帮助中心":
+      - img "question-circle"
+      - text: 帮助中心
+- banner:
+  - button "menu-fold":
+    - img "menu-fold"
+  - button "bell":
+    - img "bell"
+  - superscript: "5"
+  - text: 李 李同学 (学生)
+- main:
+  - heading "学生工作台" [level=2]
+  - text: 已选课程
+  - img "book"
+  - text: 4 门 待完成作业
+  - img "file-text"
+  - text: 6 份 本周课时
+  - img "calendar"
+  - text: 24 节 平均成绩
+  - img "trophy"
+  - text: 85.5 分 待完成作业
+  - button "查看全部"
+  - list:
+    - listitem:
+      - heading "机器学习算法实现 高难度" [level=4]
+      - text: AI实验室轮转 截止：2025-08-08
+      - list:
+        - listitem:
+          - button "right 去完成":
+            - img "right"
+            - text: 去完成
+    - listitem:
+      - heading "文献阅读报告 中等" [level=4]
+      - text: 机器人实验室 截止：2025-08-10
+      - list:
+        - listitem:
+          - button "right 去完成":
+            - img "right"
+            - text: 去完成
+    - listitem:
+      - heading "项目中期报告 高难度" [level=4]
+      - text: AI实验室轮转 截止：2025-08-15
+      - list:
+        - listitem:
+          - button "right 去完成":
+            - img "right"
+            - text: 去完成
+  - text: 今日课程
+  - button "查看日程"
+  - list:
+    - listitem:
+      - strong: 08:00-10:00
+      - text: 机器学习理论课 教学楼A301
+    - listitem:
+      - strong: 14:00-16:00
+      - text: AI实验室组会 实验楼B205
+    - listitem:
+      - strong: 19:00-21:00
+      - text: 自习时间 图书馆
+  - text: 课程学习进度
+  - button "查看课程"
+  - list:
+    - listitem:
+      - strong: AI实验室轮转
+      - text: 4 学分 65%
+      - progressbar
+    - listitem:
+      - strong: 机器人实验室
+      - text: 3 学分 45%
+      - progressbar
+    - listitem:
+      - strong: 综合素质评价
+      - text: 2 学分 80%
+      - progressbar
+```

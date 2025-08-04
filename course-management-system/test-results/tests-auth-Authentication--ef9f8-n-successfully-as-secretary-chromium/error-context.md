@@ -1,0 +1,103 @@
+# Page snapshot
+
+```yaml
+- complementary:
+  - heading "课程管理系统" [level=2]
+  - menu:
+    - menuitem "dashboard 工作台":
+      - img "dashboard"
+      - text: 工作台
+    - menuitem "book 课程管理":
+      - img "book"
+      - text: 课程管理
+    - menuitem "file-text 数据管理":
+      - img "file-text"
+      - text: 数据管理
+    - menuitem "bell 监控预警":
+      - img "bell"
+      - text: 监控预警
+    - menuitem "folder 系统管理":
+      - img "folder"
+      - text: 系统管理
+    - menuitem "bell 通知中心 5":
+      - img "bell"
+      - text: 通知中心
+      - superscript: "5"
+    - menuitem "calendar 日程管理":
+      - img "calendar"
+      - text: 日程管理
+    - menuitem "folder 文档中心":
+      - img "folder"
+      - text: 文档中心
+    - menuitem "question-circle 帮助中心":
+      - img "question-circle"
+      - text: 帮助中心
+- banner:
+  - button "menu-fold":
+    - img "menu-fold"
+  - button "bell":
+    - img "bell"
+  - superscript: "5"
+  - text: 王 王秘书 (科研秘书)
+- main:
+  - heading "秘书工作台" [level=2]
+  - text: 活跃课程
+  - img "book"
+  - text: 12 门 系统用户
+  - img "team"
+  - text: 156 人 本月新增
+  - strong:
+    - img "rise"
+    - text: "12"
+  - text: 待处理事项
+  - img "file-text"
+  - text: 23 项 系统预警
+  - img "bell"
+  - text: 3 条 系统预警
+  - button "查看全部"
+  - alert:
+    - img "exclamation-circle"
+    - text: 3名学生未完成实验室轮转志愿填报
+    - button "处理"
+  - alert:
+    - img "info-circle"
+    - text: 下周三将进行系统维护，请提前通知相关人员
+    - button "处理"
+  - alert:
+    - img "close-circle"
+    - text: 发现2起选课时间冲突，需要手动调整
+    - button "处理"
+  - text: 待处理任务
+  - button "管理任务"
+  - list:
+    - listitem:
+      - heading "收集本周课程数据" [level=4]
+      - img "clock-circle"
+      - text: 截止日期：2025-08-06
+      - list:
+        - listitem: 高优先级
+    - listitem:
+      - heading "准备月度报告" [level=4]
+      - img "clock-circle"
+      - text: 截止日期：2025-08-10
+      - list:
+        - listitem: 中等
+    - listitem:
+      - heading "处理学生选课冲突" [level=4]
+      - img "clock-circle"
+      - text: 截止日期：2025-08-05
+      - list:
+        - listitem: 高优先级
+    - listitem:
+      - heading "更新教授权限设置" [level=4]
+      - img "clock-circle"
+      - text: 截止日期：2025-08-12
+      - list:
+        - listitem: 低优先级
+  - text: 最近操作
+  - button "系统日志"
+  - list:
+    - listitem: 10:30 批准了5个新课程申请 操作人：系统管理员
+    - listitem: 09:15 导出了上月课程数据报表 操作人：王秘书
+    - listitem: 昨天 更新了实验室轮转匹配规则 操作人：系统管理员
+```

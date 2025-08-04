@@ -1,0 +1,98 @@
+# Page snapshot
+
+```yaml
+- complementary:
+  - heading "课程管理系统" [level=2]
+  - menu:
+    - menuitem "dashboard 领导仪表板":
+      - img "dashboard"
+      - text: 领导仪表板
+    - menuitem "book 课程体系设计":
+      - img "book"
+      - text: 课程体系设计
+    - menuitem "file-text 数据总览":
+      - img "file-text"
+      - text: 数据总览
+    - menuitem "folder 报告管理":
+      - img "folder"
+      - text: 报告管理
+    - menuitem "team 治理管控":
+      - img "team"
+      - text: 治理管控
+    - menuitem "bell 通知中心 5":
+      - img "bell"
+      - text: 通知中心
+      - superscript: "5"
+    - menuitem "calendar 日程管理":
+      - img "calendar"
+      - text: 日程管理
+    - menuitem "folder 文档中心":
+      - img "folder"
+      - text: 文档中心
+    - menuitem "question-circle 帮助中心":
+      - img "question-circle"
+      - text: 帮助中心
+- banner:
+  - button "menu-fold":
+    - img "menu-fold"
+  - button "bell":
+    - img "bell"
+  - superscript: "5"
+  - text: 刘 刘院长 (领导)
+- main:
+  - heading "领导仪表板" [level=2]
+  - text: 总课程数
+  - img "book"
+  - text: 45 门 较上月
+  - strong:
+    - img "rise"
+    - text: 12%
+  - text: 活跃学生
+  - img "team"
+  - text: 486 人 较上月
+  - strong:
+    - img "rise"
+    - text: 8%
+  - text: 教学质量
+  - img "trophy"
+  - text: 92.3 % 较上月
+  - strong:
+    - img "rise"
+    - text: 5%
+  - text: 资源利用率
+  - img "pie-chart"
+  - text: 78.5 % 较上月
+  - strong:
+    - img "fall"
+    - text: 3%
+  - text: 课程类型分布
+  - img "line-chart"
+  - text: 实验室轮转
+  - strong: 45%
+  - progressbar
+  - text: 综合素质评价
+  - strong: 30%
+  - progressbar
+  - text: 其他课程
+  - strong: 25%
+  - progressbar
+  - text: 质量指标
+  - img "bar-chart"
+  - text: 学生满意度
+  - progressbar:
+    - img "check-circle"
+  - text: 教学目标达成率
+  - progressbar: 88%
+  - text: 创新项目完成率
+  - progressbar: 76%
+  - text: 就业率
+  - progressbar:
+    - img "check-circle"
+  - text: 待决策事项 3项
+  - strong: 新增AI实验室轮转课程
+  - text: 需要批准3位新教授的课程申请
+  - strong: 调整综合素质评价权重
+  - text: 基于上学期数据分析的建议方案
+  - strong: 年度预算分配
+  - text: 2025年度各实验室经费分配方案
+```
